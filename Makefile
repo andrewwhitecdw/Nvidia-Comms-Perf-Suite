@@ -78,4 +78,4 @@ generate-docs:
 	$(UV) run nvcomms-perf --generate-schema-docs .
 
 # Ensure these targets are always executed, even if files with the same name exist
-.PHONY: help setup clean test
+.PHONY: help setup clean test build generate-docs
